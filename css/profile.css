@@ -1,0 +1,135 @@
+/* Estilos globais e de corpo */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* bg-gray-100 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Estilos do contentor do formulário */
+        .form-container {
+            background-color: #ffffff; /* bg-white */
+            padding: 30px; /* p-8 */
+            border-radius: 15px; /* rounded-xl */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* shadow-xl */
+            width: 100%; /* w-full */
+            max-width: 500px; /* max-w-lg */
+        }
+
+        /* Estilos dos grupos de formulário (label + input) */
+        .form-group {
+            margin-bottom: 20px; /* mb-5 */
+        }
+
+        /* Estilos para as labels */
+        label {
+            display: block;
+            margin-bottom: 8px; /* mb-2 */
+            font-weight: 600; /* font-semibold */
+            color: #374151; /* text-gray-700 */
+        }
+
+        /* Estilos para todos os inputs de texto, email, password, telefone e data */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        input[type="date"] {
+            width: 100%; /* w-full */
+            padding: 12px; /* p-3 */
+            border: 1px solid #d1d5db; /* border border-gray-300 */
+            border-radius: 10px; /* rounded-lg */
+            font-size: 16px; /* text-base */
+            box-sizing: border-box;
+            transition: border-color 0.3s ease;
+        }
+
+        /* Estilos de foco para os inputs */
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="password"]:focus,
+        input[type="tel"]:focus,
+        input[type="date"]:focus {
+            outline: none;
+            border-color: #6366f1; /* focus:border-indigo-500 */
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25); /* focus:ring focus:ring-indigo-200 */
+        }
+
+        /* Estilos para o campo de email desativado */
+        input[type="email"]:disabled {
+            background-color: #e5e7eb; /* bg-gray-200 */
+            color: #6b7280; /* text-gray-500 */
+            cursor: not-allowed;
+        }
+
+        /* Estilos para o grupo de checkboxes */
+        .checkbox-group {
+            display: flex;
+            align-items: center; /* items-center */
+            margin-bottom: 20px; /* mb-5 */
+        }
+
+        /* Estilos para os checkboxes dentro de um grupo */
+        .checkbox-group input[type="checkbox"] {
+            margin-right: 10px; /* mr-2 */
+            width: 20px; /* w-5 */
+            height: 20px; /* h-5 */
+            border-radius: 5px; /* rounded */
+            accent-color: #6366f1; /* Cor de realce para o checkbox (para browsers modernos) */
+        }
+
+        /* Estilos para o botão de submissão */
+        button {
+            width: 100%; /* w-full */
+            padding: 12px; /* py-3 */
+            background: linear-gradient(to right, #6a1b9a, #9c27b0); /* bg-indigo-600 */
+            color: #ffffff; /* text-white */
+            border: none;
+            border-radius: 10px; /* rounded-lg */
+            font-size: 18px; /* text-lg */
+            font-weight: 700; /* font-bold */
+            cursor: pointer;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Estilos de hover para o botão */
+        button:hover {
+            background: linear-gradient(to right, #6a1b9a, #9c27b0);  /* hover:bg-indigo-700 */
+            box-shadow: 0 5px 15px rgba(99, 102, 241, 0.3); /* hover:shadow-lg */
+        }
+
+        /* Estilos da caixa de mensagem */
+        .message-box {
+            padding: 15px 20px; /* px-5 py-4 */
+            border-radius: 8px; /* rounded-lg */
+            margin-bottom: 20px; /* mb-5 */
+            text-align: center; /* text-center */
+            font-weight: 600; /* font-semibold */
+        }
+
+        /* Estilos para mensagens de sucesso */
+        .message-box.success {
+            background-color: #d1fae5; /* bg-green-100 */
+            color: #065f46; /* text-green-800 */
+            border: 1px solid #34d399; /* border-green-400 */
+        }
+
+        /* Estilos para mensagens de erro */
+        .message-box.error {
+            background-color: #fee2e2; /* bg-red-100 */
+            color: #991b1b; /* text-red-800 */
+            border: 1px solid #f87171; /* border-red-400 */
+        }
+
+        /* Estilos para o título h2 */
+        .form-container h2 {
+            font-size: 30px; /* text-3xl */
+            font-weight: 700; /* font-bold */
+            text-align: center; /* text-center */
+            color: #1f2937; /* text-gray-800 */
+            margin-bottom: 32px; /* mb-8 */
+        }

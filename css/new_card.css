@@ -1,0 +1,344 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        .container {
+            
+            padding: 30px;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 1200px; /* Aumentado para acomodar duas colunas */
+            box-sizing: border-box;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        /* Novo estilo para as colunas */
+        .form-columns {
+            display: flex;
+            gap: 30px; /* Espaço entre as colunas */
+        }
+
+        .column {
+            flex: 1; /* Faz com que ambas as colunas ocupem o mesmo espaço */
+        }
+
+        .form-section {
+            margin-bottom: 25px;
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 6px;
+            background-color: #fdfdfd;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-section h2 {
+            margin-top: 0;
+            color: #555;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="number"],
+        .form-group textarea,
+        .form-group select {
+            width: calc(100% - 22px);
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .form-group input[type="submit"] {
+            background-color: #007bff;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 18px;
+            width: 100%;
+            transition: background-color 0.3s ease;
+            margin-top: 20px; /* Espaço acima do botão de submissão */
+        }
+
+        .form-group input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+
+        /* Seção de Imagens */
+        .image-inputs-container {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            background-color: #fff;
+        }
+
+        .image-input-item {
+            display: flex;
+            margin-bottom: 10px;
+            align-items: center;
+        }
+
+        .image-input-item input {
+            flex-grow: 1;
+            margin-right: 10px;
+        }
+
+        .add-image-btn {
+            background-color: #28a745;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+
+        .add-image-btn:hover {
+            background-color: #218838;
+        }
+
+        /* Seção do Calendário */
+        .calendar-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .calendar-controls button {
+            background-color: #6c757d;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+
+        .calendar-controls button:hover {
+            background-color: #5a6268;
+        }
+
+        .calendar-header {
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 5px;
+            margin-bottom: 20px;
+        }
+
+        .calendar-day-header {
+            font-weight: bold;
+            text-align: center;
+            padding: 8px;
+            background-color: #e9ecef;
+            border-radius: 4px;
+            color: #495057;
+        }
+
+        .calendar-day {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 10px 5px;
+            text-align: center;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+            position: relative; /* Para o pop-up */
+            min-height: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .calendar-day:hover {
+            background-color: #e2e6ea;
+            border-color: #cdd2d7;
+        }
+
+        .calendar-day.selected {
+            background-color: #007bff;
+            color: white;
+            border-color: #007bff;
+        }
+
+        .calendar-day.selected:hover {
+            background-color: #0056b3;
+            border-color: #0056b3;
+        }
+
+        .month-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #e9ecef;
+            padding: 10px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        .month-header h3 {
+            margin: 0;
+            color: #333;
+        }
+
+        .month-header label {
+            font-weight: normal;
+            font-size: 14px;
+            color: #555;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .month-header input[type="checkbox"] {
+            margin-left: 5px;
+            transform: scale(1.2);
+            cursor: pointer;
+        }
+
+        .date-time-popup {
+            position: absolute;
+            background-color: white;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            z-index: 1000;
+            width: 250px;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 100%; /* Posiciona abaixo do dia clicado */
+            margin-top: 10px;
+            display: none; /* Escondido por padrão */
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .date-time-popup label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .date-time-popup input[type="datetime-local"] {
+            width: calc(100% - 10px);
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        .date-time-popup button {
+            background-color: #007bff;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+
+        .date-time-popup button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Horários gerais */
+        .general-time-inputs {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+        .general-time-inputs label {
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        .general-time-inputs input {
+            margin-right: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            .form-columns {
+                flex-direction: column; /* Colunas empilham-se em telas pequenas */
+                gap: 15px;
+            }
+            .form-section {
+                padding: 15px;
+            }
+            .form-group input[type="text"],
+            .form-group input[type="number"],
+            .form-group textarea,
+            .form-group select {
+                width: calc(100% - 20px); /* Ajuste para preencher melhor em mobile */
+            }
+            .calendar-grid {
+                grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
+            }
+            .calendar-day {
+                padding: 5px;
+                min-height: 40px;
+            }
+            .date-time-popup {
+                width: 90%;
+                left: 5%;
+                transform: translateX(0);
+            }
+            .general-time-inputs {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .general-time-inputs input {
+                margin-right: 0;
+                margin-bottom: 10px;
+                width: 100%;
+            }
+        }

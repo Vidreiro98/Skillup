@@ -1,0 +1,180 @@
+      
+
+        /* Container principal do formulário */
+        .form-container {
+            background-color: white; /* Define a cor de fundo do contêiner como branco */
+            padding: 2rem; /* Adiciona preenchimento interno de 2rem */
+            border-radius: 0.5rem; /* Arredonda os cantos do contêiner */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Adiciona uma sombra suave ao redor do contêiner */
+            width: 100%; /* Define a largura do contêiner como 100% */
+            max-width: 28rem; /* Define a largura máxima do contêiner */
+            border: 1px solid #e5e7eb; /* Adiciona uma borda cinza clara ao contêiner */
+            
+        }
+
+        /* Título */
+        .form-title {
+            font-size: 1.875rem; /* Define o tamanho da fonte do título */
+            font-weight: bold; /* Define a fonte do título como negrito */
+            text-align: center; /* Centraliza o texto do título */
+            color: #1f2937; /* Define a cor do texto do título como cinza escuro */
+            margin-bottom: 1.5rem; /* Adiciona uma margem inferior ao título */
+        }
+
+        /* Controlo do botão deslizante */
+        .toggle-control {
+            display: flex; /* Define o contêiner do controle como flexível */
+            align-items: center; /* Alinha os itens flexíveis verticalmente ao centro */
+            justify-content: center; /* Alinha os itens flexíveis horizontalmente ao centro */
+            margin-bottom: 1.5rem; /* Adiciona uma margem inferior ao controle */
+            gap: 0.75rem; /* Define o espaçamento entre os itens flexíveis */
+        }
+
+        .toggle-label {
+            font-size: 1.125rem; /* Define o tamanho da fonte das etiquetas do toggle */
+            font-weight: 500; /* Define o peso da fonte das etiquetas */
+        }
+
+        .text-blue {
+            color: #2563eb; /* Define a cor do texto como azul */
+        }
+
+        .text-gray {
+            color: #6b7280; /* Define a cor do texto como cinza */
+        }
+
+        /* Estilos do botão deslizante */
+        .toggle-switch {
+            position: relative; /* Define o posicionamento relativo para o contêiner do switch */
+            display: inline-block; /* Exibe o contêiner do switch como um bloco em linha */
+            width: 60px; /* Define a largura do switch */
+            height: 34px; /* Define a altura do switch */
+        }
+
+        .toggle-switch input {
+            opacity: 0; /* Torna o input invisível */
+            width: 0; /* Define a largura do input como zero */
+            height: 0; /* Define a altura do input como zero */
+        }
+
+        .slider {
+            position: absolute; /* Posiciona o slider absolutamente dentro do seu contêiner pai */
+            cursor: pointer; /* Muda o cursor para um ponteiro ao passar sobre o slider */
+            top: 0; /* Alinha o slider ao topo */
+            left: 0; /* Alinha o slider à esquerda */
+            right: 0; /* Alinha o slider à direita */
+            bottom: 0; /* Alinha o slider à parte inferior */
+            background-color: #ccc; /* Define a cor de fundo do slider como cinza claro */
+            transition: .4s; /* Adiciona uma transição suave de 0.4 segundos para todas as propriedades */
+            border-radius: 34px; /* Arredonda os cantos do slider para torná-lo em forma de pílula */
+        }
+
+        .slider:before {
+            position: absolute; /* Posiciona o "círculo" do slider absolutamente */
+            content: ""; /* Cria um pseudo-elemento vazio */
+            height: 26px; /* Define a altura do círculo */
+            width: 26px; /* Define a largura do círculo */
+            left: 4px; /* Posiciona o círculo a 4px da esquerda */
+            bottom: 4px; /* Posiciona o círculo a 4px da parte inferior */
+            background-color: white; /* Define a cor de fundo do círculo como branco */
+            transition: .4s; /* Adiciona uma transição suave de 0.4 segundos */
+            border-radius: 50%; /* Arredonda os cantos do círculo para torná-lo um círculo perfeito */
+        }
+
+        input:checked + .slider {
+            background-color: #2196F3; /* Muda a cor de fundo do slider para azul quando o input está marcado */
+        }
+
+        input:focus + .slider {
+            box-shadow: 0 0 1px #2196F3; /* Adiciona uma sombra de foco azul ao slider */
+        }
+
+        input:checked + .slider:before {
+            transform: translateX(26px); /* Move o círculo 26px para a direita quando o input está marcado */
+        }
+
+        /* Estilos dos campos de formulário */
+        .form-group {
+            margin-bottom: 1rem; /* Adiciona uma margem inferior a cada grupo de formulário */
+        }
+
+        .form-label {
+            display: block; /* Exibe a etiqueta como um bloco */
+            font-size: 0.875rem; /* Define o tamanho da fonte da etiqueta */
+            font-weight: 500; /* Define o peso da fonte da etiqueta */
+            color: #374151; /* Define a cor do texto da etiqueta como cinza escuro */
+            margin-bottom: 0.25rem; /* Adiciona uma pequena margem inferior à etiqueta */
+        }
+
+        .form-input {
+            display: block; /* Exibe o input como um bloco */
+            width: 100%; /* Define a largura do input como 100% */
+            padding: 0.5rem 1rem; /* Adiciona preenchimento interno ao input */
+            margin-top: 0.25rem; /* Adiciona uma pequena margem superior ao input */
+            border: 1px solid #d1d5db; /* Adiciona uma borda cinza clara ao input */
+            border-radius: 0.5rem; /* Arredonda os cantos do input */
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* Adiciona uma sombra suave ao input */
+            font-size: 0.875rem; /* Define o tamanho da fonte do input */
+            outline: none; /* Remove o contorno padrão do foco */
+        }
+
+        .form-input:focus {
+            border-color: #3b82f6; /* Muda a cor da borda ao focar no input */
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5); /* Adiciona uma sombra de foco azul ao input */
+        }
+
+        /* Campo de telefone (escondido por padrão) */
+        .hidden {
+            display: none; /* Esconde o elemento */
+        }
+
+        /* Botão de submissão */
+        .submit-button {
+            width: 100%; /* Define a largura do botão como 100% */
+            background-color: #2563eb; /* Define a cor de fundo do botão como azul */
+            color: white; /* Define a cor do texto do botão como branco */
+            font-weight: bold; /* Define a fonte do botão como negrito */
+            padding: 0.5rem 1rem; /* Adiciona preenchimento interno ao botão */
+            border-radius: 0.5rem; /* Arredonda os cantos do botão */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06); /* Adiciona uma sombra ao botão */
+            transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out; /* Adiciona transições suaves para cor de fundo e transformação */
+            cursor: pointer; /* Muda o cursor para um ponteiro ao passar sobre o botão */
+            border: none; /* Remove a borda do botão */
+            outline: none; /* Remove o contorno de foco do botão */
+        }
+
+        .submit-button:hover {
+            background-color: #1d4ed8; /* Muda a cor de fundo do botão ao passar o mouse */
+            transform: scale(1.02); /* Aumenta ligeiramente o tamanho do botão ao passar o mouse */
+        }
+
+        .submit-button:focus {
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5), 0 0 0 6px rgba(59, 130, 246, 0.2); /* Adiciona uma sombra de foco azul ao botão */
+        }
+
+        /* Mensagem de sucesso */
+        .success-alert {
+            background-color: #d1fae5; /* Define a cor de fundo do alerta de sucesso */
+            border: 1px solid #34d399; /* Adiciona uma borda verde ao alerta */
+            color: #065f46; /* Define a cor do texto do alerta como verde escuro */
+            padding: 0.75rem 1rem; /* Adiciona preenchimento interno ao alerta */
+            border-radius: 0.5rem; /* Arredonda os cantos do alerta */
+            position: relative; /* Define o posicionamento relativo */
+            margin-bottom: 1.5rem; /* Adiciona uma margem inferior ao alerta */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06); /* Adiciona uma sombra ao alerta */
+        }
+
+        .success-alert strong {
+            font-weight: bold; /* Define o texto em negrito dentro do alerta */
+        }
+
+        .success-alert ul {
+            list-style: disc; /* Define o estilo da lista como discos */
+            padding-left: 1.25rem; /* Adiciona preenchimento à esquerda à lista */
+            margin-top: 0.5rem; /* Adiciona margem superior à lista */
+        }
+
+        .success-alert p {
+            margin-top: 1rem; /* Adiciona margem superior ao parágrafo dentro do alerta */
+            font-size: 0.875rem; /* Define o tamanho da fonte do parágrafo */
+        }

@@ -1,0 +1,69 @@
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px; /* opcional, para não ficar esticado demais */
+    margin: 0 auto;    /* centraliza */
+}
+
+
+.card-evento {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease;
+}
+
+.card-evento:hover {
+    transform: translateY(-5px);
+}
+
+/* Imagem */
+.card-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Conteúdo */
+.card-content {
+    padding: 15px;
+    flex-grow: 1;
+}
+
+.card-content h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: #555;
+    margin: 4px 0;
+}
+
+/* Footer */
+.card-footer {
+    padding: 15px;
+    text-align: center;
+}
+
+.btn-curso {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(to right, #6a1b9a, #9c27b0); 
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.btn-curso:hover {
+    background: black;
+}
